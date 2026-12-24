@@ -13,6 +13,16 @@
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 2
+            ////2.Get a list of only the product names from ProductList.Print
+            ////each name.
+            //var res = Source.ProductList.Select(p =>p.ProductName);
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
+
         }
     }
 }
