@@ -39,6 +39,16 @@
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 5
+            ////5. Get all products that are in stock (UnitsInStock > 0) and
+            ////belong to the "Condiments" category.
+
+            //var res = Source.ProductList.Where(p => p.UnitsInStock ==0 && p.Category == "Condiments");
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
