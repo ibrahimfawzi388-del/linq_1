@@ -66,6 +66,16 @@ namespace linq_1
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 7
+            ////7. Print each product's name along with its position (1-based)
+            ////in the list. Expected format: 1. Chai, 2. Chang, etc.
+
+            //var res = Source.ProductList.Select((p, i) => $" {i+ 1}. {p.ProductName}");
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
