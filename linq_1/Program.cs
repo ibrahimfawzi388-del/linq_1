@@ -86,6 +86,16 @@ namespace linq_1
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 9
+            ////9. Get all products from the "Beverages" category, sorted by
+            ////UnitsInStock descending. Print name and stock.
+            
+            //var res = Source.ProductList.Where(p => p.Category == "Beverages").OrderByDescending(p => p.UnitsInStock).Select(p => new { Name = p.ProductName, Stock = p.UnitsInStock });
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
