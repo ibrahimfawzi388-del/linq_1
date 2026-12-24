@@ -22,7 +22,15 @@
             //    Console.WriteLine(n);
             //}
             #endregion
-
+            #region 3
+            ////3. Sort all products by UnitPrice (ascending). Print each
+            ////product's name and price.
+            //var res = Source.ProductList.OrderBy(p => p.UnitPrice).Select(p => new { p.ProductName, p.UnitPrice });
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
