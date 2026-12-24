@@ -31,6 +31,14 @@
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 4
+            ////4. Get all products where UnitPrice is between 10 and 30
+            //var res = Source.ProductList.Where(p => p.UnitPrice >= 10 && p.UnitPrice <= 30);
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
