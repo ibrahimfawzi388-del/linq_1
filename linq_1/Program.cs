@@ -1,4 +1,5 @@
-﻿using System.Drawing;
+﻿using System.Diagnostics.Metrics;
+using System.Drawing;
 using System.Xml.Linq;
 
 namespace linq_1
@@ -138,6 +139,20 @@ namespace linq_1
             //{
             //    Console.WriteLine(word);
             //}
+            #endregion
+            #region 13
+            //13.Create a list of all digits in the array whose second
+            //letter is 'i' that is reversed from the order in the
+            //original array.
+
+            String[] Arr = { "aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry" };
+
+            var res =Arr.Where(a => a[1] == 'i')
+               .Reverse();
+            foreach (String str in res)
+            {
+                Console.WriteLine(str);
+            }
             #endregion
         }
     }
