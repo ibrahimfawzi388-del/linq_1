@@ -113,6 +113,16 @@ namespace linq_1
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 11
+            ////11. Show position number alongside ProductName
+
+            //var res = Source.ProductList.Select((p, i) => $"{i}. {p.ProductName}");
+
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
