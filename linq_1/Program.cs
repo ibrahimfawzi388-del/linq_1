@@ -76,6 +76,16 @@ namespace linq_1
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 8
+            ////8. Sort ProductList by Category ascending, then within each
+            ////category, sort by UnitPrice descending.
+            //var res = Source.ProductList.OrderBy(p => p.Category)
+            //                            .ThenByDescending(p => p.UnitPrice);
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
         }
     }
 }
