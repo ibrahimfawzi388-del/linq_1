@@ -89,8 +89,25 @@ namespace linq_1
             #region 9
             ////9. Get all products from the "Beverages" category, sorted by
             ////UnitsInStock descending. Print name and stock.
-            
+
             //var res = Source.ProductList.Where(p => p.Category == "Beverages").OrderByDescending(p => p.UnitsInStock).Select(p => new { Name = p.ProductName, Stock = p.UnitsInStock });
+            //foreach (var n in res)
+            //{
+            //    Console.WriteLine(n);
+            //}
+            #endregion
+            #region 10
+            ////10. Using QUERY SYNTAX with a compound from clause, list
+            ////all orders placed in 1997 or later showing CustomerID and
+            ////OrderDate
+            //var res = from c in Source.CustomerList
+            //          from o in c.Orders
+            //          where o.OrderDate >= new DateTime(1997, 1, 1)
+            //                select new
+            //          {
+            //              c.CustomerID,
+            //              o.OrderDate
+            //          };
             //foreach (var n in res)
             //{
             //    Console.WriteLine(n);
