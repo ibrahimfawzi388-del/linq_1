@@ -123,6 +123,22 @@ namespace linq_1
             //    Console.WriteLine(n);
             //}
             #endregion
+            #region 12
+            ////12. Sort first by-word length and then by a
+            ////case-insensitive sort of the words in an array.
+            ////String [] Arr = {"aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry"};
+
+            //string[] Arr = { "aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry" };
+
+            //var sorted = Arr
+            //    .OrderBy(word => word.Length)
+            //    .ThenBy(word => word, StringComparer.OrdinalIgnoreCase);
+
+            //foreach (string word in sorted)
+            //{
+            //    Console.WriteLine(word);
+            //}
+            #endregion
         }
     }
 }
